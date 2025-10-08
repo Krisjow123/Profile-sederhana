@@ -1,0 +1,74 @@
+body {
+    font-family: 'Times New Roman', serif; 
+    margin: 0;
+}
+
+body {
+    font-family: 'Times New Roman', serif;
+    margin: 0;
+    background-image: url('download.jpg'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+#header {
+    background-color: rgb(239, 121, 178);
+    padding: 5px 20px;
+    text-align: center;
+    top: 0;
+}
+
+.container {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    margin: 20px;
+}
+
+.profil {
+    width: 60%;
+    text-align: center;
+    margin-bottom: 40px;
+    color: rgb(255, 255, 255); 
+}
+
+.profil img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    margin-top: 30px;
+}
+
+.galeri {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20;
+    width: auto;
+}
+
+.galeri h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    border: solid 5px #d42f74;
+    padding: 5px;
+}
+
+.kartu-aktivitas {
+    background-color: rgb(169, 42, 183);
+    padding: 20px;
+    border: 1px solid #ffffff;
+    border-radius: 20px;
+    width: 25%;
+    text-align: center;
+    flex-basis: 20%;
+}
+
+.kartu-aktivitas:hover {
+    transform: translateY(-8px);
+}
